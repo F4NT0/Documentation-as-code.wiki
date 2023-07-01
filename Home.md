@@ -15,7 +15,7 @@ Meu nome é Gabriel Fanto e eu serei seu guia nesse mundo incrível da documenta
 
 <table align="center">
     <tr>
-        <td><img src="images\presentation-portuguese.png"></td>
+        <td><img src="../images\presentation-portuguese.png"></td>
     </tr>
 </table>
 
@@ -36,7 +36,7 @@ My name is Gabriel Fanto, and I will be your guide in this incredible world of d
 
 <table align="center">
     <tr>
-        <td><img src="images\presentation-english.png"></td>
+        <td><img src="../images\presentation-english.png"></td>
     </tr>
 </table>
 
