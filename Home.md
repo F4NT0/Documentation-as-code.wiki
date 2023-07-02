@@ -1,4 +1,4 @@
-# $$\boxed{\color{orange}\frak{ Documentation \space as \space a \space code}}$$
+# $$\boxed{\color{orange}\frak{ Documentation \space as \space code}}$$
 
 ---
 <br>
