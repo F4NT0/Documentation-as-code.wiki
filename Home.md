@@ -53,7 +53,7 @@ $$\sf Páginas $$
     </tr>
     <tr>
         <td>Como colocar títulos básicos</td>
-        <td><a href="Titulos.md">Titulos</a></td>
+        <td><a href="Titulos">Titulos</a></td>
         <td><p>&#9989;</p></td>
     </tr>
 </table>
