@@ -6,7 +6,7 @@ Quanto mais **#** colocarmos, menor vai ficando o título.
 
 <table align="center">
     <tr>
-        <td><img src="../images/titulos.png"></td>
+        <td><img src="images/titulos.png"></td>
     </tr>
 </table>
 
@@ -20,4 +20,4 @@ Como fica o exemplo de cima:
 
 ---
 
-Próximo Tópico: [Títulos avançados em KateX](Advanced/Titulos-Avancados)
+Próximo Tópico: [Títulos avançados em KateX](Titulos-Avancados)
