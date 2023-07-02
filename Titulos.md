@@ -1,8 +1,8 @@
 ## $$\sf Criando \space Títulos \space básicos$$
 
-Em markdown criamos títulos utilizando o símbolo $\color{orange}\sf \#$ para determinar que todo o texto da linha é um título.
+Em markdown criamos títulos utilizando o símbolo **#** para determinar que todo o texto da linha é um título.
 
-Quanto mais $\color{orange}\sf \#$ colocarmos, menor vai ficando o título.
+Quanto mais **#** colocarmos, menor vai ficando o título.
 
 <table align="center">
     <tr>
