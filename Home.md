@@ -3,9 +3,7 @@
 ---
 <br>
 Sejam bem vindos a minha wiki de documentação como código! aqui vou lhes ensinar como fazer uma documentação de qualidade utilizando as melhores ferramentas que o Github pode oferecer.
-
-<br>
-
+<br><br>
 Meu nome é Gabriel Fanto Stundner e eu serei seu guia nesse mundo incrível da documentação como código, onde irei mostrar tecnologias e ferramentas para auxiliar vocês desenvolvedores a documentar seus projetos profissionais e pessoais de uma forma efetiva e prática.
 
 <br>
@@ -37,23 +35,17 @@ $$\sf Tudo \space sobre \space o \space básico \space de \space Markdown$$
     </tr>
 </table>
 <br>
-Markdown é uma linguagem de marcação leve e fácil de usar, projetada para formatar e estruturar textos de forma simples e legível. Ela permite criar documentos com formatação básica, como cabeçalhos, listas, links, ênfase em texto e imagens, sem a necessidade de utilizar códigos HTML complexos.
-
+Markdown é uma linguagem de marcação leve e fácil de usar, projetada para formatar e estruturar textos de forma simples e legível. 
 <br>
-
+Ela permite criar documentos com formatação básica, como cabeçalhos, listas, links, ênfase em texto e imagens, sem a necessidade de utilizar códigos HTML complexos.
+<br><br>
 O Markdown foi desenvolvido para ser altamente legível, tanto na forma bruta quanto renderizado em HTML. Ele é amplamente utilizado em plataformas de escrita, blogs, fóruns e ferramentas de documentação, como o GitHub, o Stack Overflow e o Jupyter Notebook.
-
-<br>
-
-A sintaxe do Markdown é baseada em texto simples, usando caracteres especiais e convenções para indicar elementos de formatação. Por exemplo, um texto entre asteriscos (*) ou underscores (_) é convertido para itálico, enquanto um texto entre dois asteriscos (**) ou dois underscores (__), é convertido para negrito.
-
-<br>
-
+<br><br>
 A linguagem Markdown é popular devido à sua simplicidade e facilidade de aprendizado, tornando-a uma opção acessível para criar documentos bem formatados sem a necessidade de conhecimento avançado em linguagens de marcação mais complexas, como HTML ou LaTeX.
 
 $$\sf Páginas $$
 
-<table>
+<table align="center">
     <tr>
         <th>Descrição</th>
         <th>Página</th>
@@ -76,7 +68,7 @@ Agora vamos utiizar o Github e o Visual Studio Code para criarmos uma documenta�
 
 $$\sf Páginas $$
 
-<table>
+<table align="center">
     <tr>
         <th>Descrição</th>
         <th>Página</th>
@@ -99,7 +91,7 @@ Agora que temos todas as estruturas entendidas, vamos construir documentos mais 
 
 $$\sf Páginas $$
 
-<table>
+<table align="center">
     <tr>
         <th>Descrição</th>
         <th>Página</th>
